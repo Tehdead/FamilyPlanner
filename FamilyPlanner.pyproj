@@ -1,0 +1,74 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>03b6853c-5131-422d-bfcd-89b56294d153</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>
+    </StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>FamilyPlanner</Name>
+    <RootNamespace>FamilyPlanner</RootNamespace>
+    <IsWindowsApplication>False</IsWindowsApplication>
+    <InterpreterId>Global|VisualStudio|.venv</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Planner.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="planner_core\font_installer.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="planner_core\pdf_generator.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="planner_core\pdf_shopping_list.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="planner_core\shopping_list.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="planner_core\theme_manager.py">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|VisualStudio|.venv" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\fonts\DejaVuSans-Bold.ttf" />
+    <Content Include="assets\fonts\DejaVuSans.ttf" />
+    <Content Include="assets\fonts\NotoEmoji-Regular.ttf" />
+    <Content Include="bootstrap.ps1" />
+    <Content Include="LICENSE" />
+    <Content Include="LICENSE.txt" />
+    <Content Include="README.md" />
+    <Content Include="themes\classic.yaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="assets\" />
+    <Folder Include="assets\fonts\" />
+    <Folder Include="planner_core\" />
+    <Folder Include="themes\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>

@@ -1,0 +1,29 @@
+name: Classic
+fonts:
+  # If you place these files under assets/fonts, they will be used.
+  # Otherwise, Helvetica/Helvetica-Bold is used as a fallback.
+  title:
+    family: "DejaVuSans-Bold"
+    file: "DejaVuSans-Bold.ttf"
+    size: 20
+  header:
+    family: "DejaVuSans-Bold"
+    file: "DejaVuSans-Bold.ttf"
+    size: 12
+  body:
+    family: "DejaVuSans"
+    file: "DejaVuSans.ttf"
+    size: 11
+
+colors:
+  background: "#FFFFFF"
+  text: "#000000"
+  accent: "#1F4B99"
+  row_alt: "#F3F6FC"
+
+page:
+  margins_in:
+    top: 0.75
+    right: 0.75
+    bottom: 0.75
+    left: 0.75

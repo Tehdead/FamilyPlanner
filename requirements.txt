@@ -1,0 +1,5 @@
+﻿PyYAML
+reportlab
+python-docx
+Pillow
+rich
